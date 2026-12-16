@@ -162,20 +162,26 @@
 ## <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="32"/> GitHub stats
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aarifnepz&theme=tokyonight" width="100%" alt="Profile details"/>
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Profile details"/>
 </p>
 
 <table align="center">
   <tr>
     <td align="center"><img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/0b335028-1d3d-4ee5-b5b3-a373d499be7e" width="220" alt="Laptop with charts"/></td>
-    <td align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aarifnepz&theme=tokyonight" alt="Stats"/></td>
+    <td align="center"><img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Stats"/></td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aarifnepz&theme=tokyonight" alt="Repos per language"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aarifnepz&theme=tokyonight" alt="Most commit language"/>
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language"/>
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most commit language"/>
 </p>
+
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time"/>
+</p>
+
+<p align="center"><sub>Includes contributions to private repositories. Stats refresh daily.</sub></p>
 
 <!-- ================= LANGUAGES ================= -->
 ## 🗣️ I say hello in many languages
