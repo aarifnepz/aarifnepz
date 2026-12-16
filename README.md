@@ -194,7 +194,7 @@
     <td width="60%">
       <img src="https://img.shields.io/badge/Nepali-Native-DC143C?style=flat-square"/>
       <img src="https://img.shields.io/badge/Hindi-Native-FF9933?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Bihari-Native-138808?style=flat-square"/><br/>
+      <img src="https://img.shields.io/badge/Bhojpuri-Native-138808?style=flat-square"/><br/>
       <img src="https://img.shields.io/badge/English-C1-012169?style=flat-square"/>
       <img src="https://img.shields.io/badge/Turkish-C1-E30A17?style=flat-square"/><br/>
       <img src="https://img.shields.io/badge/Urdu-B2-01411C?style=flat-square"/>
