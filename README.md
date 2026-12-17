@@ -217,9 +217,3 @@ I'm open to collaborating on **AI, infrastructure and network security, and full
     <img src="https://user-images.githubusercontent.com/74038190/216122065-2f028bae-25d6-4a3c-bc9f-175394ed5011.png" width="60" alt="Email"/>
   </a>
 </p>
-
-<br/>
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284136-03988914-d899-44b4-b1d9-4eeccf656e44.gif" width="500" alt="Dinosaur game"/>
-</p>
