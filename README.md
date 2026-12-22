@@ -6,8 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49.7%" alt="Productive time"/>
-  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49.7%" alt="Stats"/>
+  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="50%" alt="Productive time"/><img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="50%" alt="Stats"/>
 </p>
 
 <p align="center"><sub>Includes contributions to private repositories. Stats refresh daily.</sub></p>
