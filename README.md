@@ -5,12 +5,10 @@
   <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Profile details"/>
 </p>
 
-<table align="center">
-  <tr>
-    <td align="center"><img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time"/></td>
-    <td align="center"><img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Stats"/></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49.7%" alt="Productive time"/>
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49.7%" alt="Stats"/>
+</p>
 
 <p align="center"><sub>Includes contributions to private repositories. Stats refresh daily.</sub></p>
 
