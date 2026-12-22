@@ -1,10 +1,20 @@
-<!-- ================= BANNER ================= -->
+<!-- ================= STATS ================= -->
+## <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="32"/> GitHub stats
+
 <p align="center">
-  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/80728820-e06b-4f96-9c9e-9df46f0cc0a5" width="100%" alt="Animated network and laptop banner"/>
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Profile details"/>
 </p>
 
-<h1 align="center">Hello, I'm Mahammad Aarif Ansari</h1>
+<table align="center">
+  <tr>
+    <td align="center"><img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time"/></td>
+    <td align="center"><img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Stats"/></td>
+  </tr>
+</table>
 
+<p align="center"><sub>Includes contributions to private repositories. Stats refresh daily.</sub></p>
+
+<!-- ================= INTRO ================= -->
 <p align="center">
   <a href="https://github.com/aarifnepz">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=680&lines=AI+Engineer+%26+System+Administrator;Locally+hosted+LLM+%26+RAG+systems;Full-stack%3A+React+%C2%B7+TypeScript+%C2%B7+Node.js;MSc+Computer+Engineering+student" alt="Typing intro"/>
@@ -110,12 +120,12 @@
 ## <img src="https://user-images.githubusercontent.com/74038190/216122028-c05b52fb-983e-4ee8-8811-6f30cd9ea5d5.png" width="32"/> Tech stack
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="80" alt="Python"/>
-  <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="80" alt="React"/>
-  <img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="80" alt="Node.js"/>
-  <img src="https://user-images.githubusercontent.com/74038190/212281775-b468df30-4edc-4bf8-a4ee-f52e1aaddc86.gif" width="80" alt="Git"/>
-  <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="80" alt="GitHub"/>
-  <img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="80" alt="VS Code"/>
+  <img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" height="72" align="middle" alt="Python"/>
+  <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" height="72" align="middle" alt="React"/>
+  <img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" height="72" align="middle" alt="Node.js"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="72" align="middle" alt="Git"/>
+  <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" height="72" align="middle" alt="GitHub"/>
+  <img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" height="72" align="middle" alt="VS Code"/>
 </p>
 
 **Languages**
@@ -157,31 +167,6 @@
   <img src="https://img.shields.io/badge/Endpoint%20Security-15803D?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Microsoft%20365-D83B01?style=for-the-badge&logo=microsoft&logoColor=white"/>
 </p>
-
-<!-- ================= STATS ================= -->
-## <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="32"/> GitHub stats
-
-<p align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Profile details"/>
-</p>
-
-<table align="center">
-  <tr>
-    <td align="center"><img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/0b335028-1d3d-4ee5-b5b3-a373d499be7e" width="220" alt="Laptop with charts"/></td>
-    <td align="center"><img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Stats"/></td>
-  </tr>
-</table>
-
-<p align="center">
-  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language"/>
-  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most commit language"/>
-</p>
-
-<p align="center">
-  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time"/>
-</p>
-
-<p align="center"><sub>Includes contributions to private repositories. Stats refresh daily.</sub></p>
 
 <!-- ================= LANGUAGES ================= -->
 ## 🗣️ I say hello in many languages
